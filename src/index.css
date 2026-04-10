@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Theme */
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+}
+
+/* Responsive Fix */
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
